@@ -8,7 +8,7 @@ stack:
   - Selenium
   - BeautifulSoup
 languages: [Python]
-types: [tool, automation]
+types: [tool, automation, concorrenza]
 priority: 6
 status: finished
 start_date: 2023-09
