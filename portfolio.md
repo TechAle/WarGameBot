@@ -1,19 +1,19 @@
 ---
 name: WarGameBot
-tagline: Due browser headless, una partita, un socket
-description: Studio di automazione di un'interfaccia web, dove due istanze di Firefox senza finestra vengono pilotate con Selenium, si sfidano in un gioco da browser e si coordinano con un socket locale, come due processi concorrenti che devono restare d'accordo.
-highlight: Selenium · due browser coordinati
+tagline: Due browser headless che si coordinano su un socket
+description: Studio di automazione con due istanze di Firefox headless pilotate da Selenium, che si sfidano e si sincronizzano su un socket locale, con attese esplicite e limiti ai tentativi invece di sleep.
+highlight: Selenium · 2 processi · sincronizzazione
 stack:
-  - Python
-  - Selenium
-  - BeautifulSoup
-languages: [Python]
+  linguaggi: [Python]
+  automazione: [Selenium, BeautifulSoup]
 types: [tool, automation, concorrenza]
-priority: 6
+priority: 4
 status: finished
 start_date: 2023-09
 end_date: 2023-09
 ---
+
+Due browser headless che si coordinano su un socket per giocare la stessa partita, con attese esplicite e limiti ai tentativi.
 
 ## Contesto
 
